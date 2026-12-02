@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from "react";
 
-
 function API(){
     const [dogImage, setDogImage] = useState([]);
 
@@ -16,7 +15,6 @@ function API(){
         };
     };
 
-    //useEffect(() => {fetchData();},[]);
     const generateDog = () => {
         fetchData();
     }
